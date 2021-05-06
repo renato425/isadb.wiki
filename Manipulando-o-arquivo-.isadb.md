@@ -23,8 +23,8 @@ Exemplo:
 $NomeDaChave[ValorDaChave]
 ```
 
-Como já informado. Você pode gerar ele pelo js:
+Como informado na página: [Métodos = JS](https://github.com/renato425/isadb/wiki/M%C3%A9todos-=--JS). Você pode gerar ele pelo js:
 
 ```js
-console.log('NomeDaChave') //ValorDaChave
+console.log(db.get('NomeDaChave')) //ValorDaChave
 ```
