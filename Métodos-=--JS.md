@@ -37,7 +37,7 @@ $newSet[valorzinho bacana!]
 ```js
 db.get('newSet')
 ```
-Ele retorna um arquivo para você! Você pode ver em ação no console, ou colocando em funções. Vou dar um exemplo pelo [discord.js](https://www.npmjs.com/package/discord.js)
+Ele retorna um valor para você! Você pode ver em ação no console, ou colocando em funções. Vou dar um exemplo pelo [discord.js](https://www.npmjs.com/package/discord.js)
 
 ```js
 bot.on('message', message => {
