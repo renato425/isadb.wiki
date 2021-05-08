@@ -18,15 +18,15 @@ const arrayTransformer = new isadb.arrayTransformer()
 
 Transforma uma string em um array.
 
-Você pode fazer isso no `get` por exemplo. Quando ele retorna uma array, você vai poder transformar ele em uma string
+Você pode fazer isso no array do `set`. Para transformar um array que seria usado no set. Para retornar no console por exemplo
 
 ```js
 arrayTransformer.stringToArray('[Arroz, Feijão, e Batata]') //['Arroz', 'Feijão', 'e Batata']
 ```
 
-Exemplo no `get`:
+Exemplo no `console`:
 ```js
-arrayTransformer.stringToArray(db.get('newArray'))
+console.log(arrayTransformer.stringToArray('[Arroz, Feijão, e Batata']')) // ['Arroz', 'Feijão', 'e Batata']
 ```
 
 
